@@ -1,0 +1,97 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: white;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+header {
+    background-color: #000080;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
+
+main {
+    display: flex;
+    justify-content: space-between;
+    padding: 20px;
+    flex: 1;
+}
+
+.konten-kiri img {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    display: block;
+    margin-bottom: 15px;
+}
+
+.instagram-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 10px;
+}
+.instagram-link a {
+    color: blue;
+    text-decoration: none;
+    font-size: 16px;
+}
+.instagram-link a:hover {
+    text-decoration: underline;
+}
+
+.konten-tengah {
+    width: 60%;
+    padding: 0 20px;
+}
+
+.konten-tengah h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.konten-tengah p {
+    text-align: justify;
+    margin-bottom: 15px;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.konten-kanan {
+    text-align: center;
+    margin-left: 40px;
+}
+
+.konten-kanan img {
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    margin-bottom: 10px;
+}
+
+.konten-kanan a {
+    color: blue;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+.konten-kanan a:hover {
+    text-decoration: underline;
+}
+
+footer {
+    background-color: #000080;
+    color: white;
+    text-align: center;
+    padding: 10px;
+    margin-top: 20px;
+}
